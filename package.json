@@ -18,7 +18,7 @@
     }
   },
   "dependencies": {
-  "keytar": "^8.0.0",
+    "keytar": "^7.9.0",
     "@octokit/rest": "^19.0.13",
     "better-sqlite3": "^12.8.0",
     "chrome": "^0.1.0",
