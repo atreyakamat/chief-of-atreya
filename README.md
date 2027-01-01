@@ -1,11 +1,23 @@
-# ⚡ Zen Agent: The Ultimate Personal Jarvis
+# Zen, a personal desktop assistant
+
+Zen is an AI assistant that lives in the Windows system tray. You talk to it or type to it, and it helps run your day: tasks, time tracking, messages, email, screenshots you can search later, and your home server.
+
+- **Built with:** Electron, Node.js, SQLite, and Python for voice and computer control.
+- **Who it's for:** one person, on their own Windows PC.
+- **In control:** replies it drafts for messages and email wait for your approval before they are sent.
+
+The full plan is in [PRD.md](PRD.md), and progress is in [ACTION_ITEMS.md](ACTION_ITEMS.md).
+
+---
+
+## Setup guide
 
 Welcome to **Zen**. Your system is a Multi-Agent Supervisor tailored for your Ryzen 5700G. It runs natively as a Windows application, consumes zero idle CPU/VRAM, and operates completely free.
 
 ## Step 1: Initial Installation
 Because we built robust cross-platform setup scripts, installation is fully automated.
 
-1. **Open your terminal** in the project folder (`C:\Projects\chief-of-atreya`).
+1. **Open your terminal** in the project folder.
 2. **Download Supertonic TTS:** Because Supertonic is a standalone highly-optimized engine, you need to clone it directly into the project root:
    ```bash
    git clone https://github.com/supertone-inc/supertonic.git supertonic
